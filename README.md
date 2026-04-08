@@ -1,7 +1,7 @@
 # Hi there, I'm Jatin 👋 
 
 <p align="left">
-<a href="https://https://personal-portfolio-drab-two-91.vercel.app/" target="_blank">
+<a href="https://personal-portfolio-drab-two-91.vercel.app/" target="_blank">
 <img src="https://img.shields.io/badge/View%20Portfolio-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
 </a>
 <a href="https://www.linkedin.com/in/jatin-saini-214795257/" target="_blank">
